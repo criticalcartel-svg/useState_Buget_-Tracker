@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  .center {
+    @apply flex h-screen overflow-hidden justify-center items-center;
+  }
+}
